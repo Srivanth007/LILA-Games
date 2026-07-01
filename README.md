@@ -4,7 +4,7 @@ A browser-based telemetry visualization tool for LILA BLACK level designers. Exp
 
 ## 🔗 Live Demo
 
-> **[https://YOUR-DEPLOYMENT-URL-HERE]**
+> **[https://srivanth007.github.io/LILA-Games/](https://srivanth007.github.io/LILA-Games/)**
 
 ---
 
